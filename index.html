@@ -269,11 +269,10 @@ $('#zout').onclick=()=>svg.transition().duration(250).call(zoom.scaleBy,1/1.6);
 /* ---------- panel ---------- */
 function overview(){
   const segs=trip.segments,photos=segs.reduce((n,s)=>n+s.photos.length,0),mi=segs.reduce((n,s)=>n+rmi(s),0);
-  $('#panel').innerHTML=`<h1>${esc(trip.title)}</h1><p class="sub">${esc(trip.subtitle)}</p>${trip.note?`<p class="note">${esc(trip.note)}</p>`:''}
+  $('#panel').innerHTML=`${head(null)}
   <div class="stats"><div><b>${segs.length}</b><span>stops</span></div><div><b>≈${mi.toLocaleString()}</b><span>miles</span></div><div><b>${photos}</b><span>photos</span></div></div>
   <ul class="key" aria-label="Map key">${Object.entries(trip.kinds||{}).map(([k,t])=>`<li><i class="k-${k}"></i>${esc(t)}</li>`).join('')}<li><i class="twice"></i>Visited twice</li></ul>
   <p class="meta">Tap a stop, a stretch of the route, or pick from the list.</p>
-  ${partBtns(null)}
   ${parts().length?parts().map(pt=>`<h3 class="ph"><a href="#${esc(pt.id)}">${esc(pt.title)}</a><small>${esc(pspan(pt))}</small></h3>${stopList(pt.segs)}`).join(''):stopList(segs)}`;
 }
 /* chapters ("parts") of the trip, for zooming in on one region */
@@ -282,9 +281,11 @@ const pspan=pt=>`${day(pt.segs[0].date)} to ${day(pt.segs.at(-1).end||pt.segs.at
 const partOf=id=>parts().find(pt=>pt.ids.includes(id));
 const partBtns=cur=>parts().length?`<nav class="parts" aria-label="Parts of the trip"><button class="pill ${cur?'':'on'}" data-part="">Whole trip</button>${parts().map(pt=>`<button class="pill ${cur&&cur.id===pt.id?'on':''}" data-part="${esc(pt.id)}">${esc(pt.title)}</button>`).join('')}</nav>`:'';
 function stopList(list){return `<ul class="days">${list.map(s=>{const i=trip.segments.indexOf(s);return `<li><button data-id="${esc(s.id)}"><span class="num"><i class="k-${esc(s.kind||'camp')}"></i></span><span><strong>${esc(s.title)}</strong><small>${esc(span(s))} · ${s.photos.length?s.photos.length+' photos':'photos coming soon'}${mil(s)?' · '+mil(s):''}</small></span>${s.photos[0]?`<img alt="" src="${esc(th(s.photos[0],0,i))}">`:''}</button></li>`}).join('')}</ul>`}
+/* same header + part buttons in overview and part view, so the buttons stay put */
+const head=cur=>`<h1>${esc(trip.title)}</h1><p class="sub">${esc(trip.subtitle)}</p>${trip.note?`<p class="note">${esc(trip.note)}</p>`:''}${partBtns(cur)}`;
 function partView(pt){
   const ps=parts(),k=ps.findIndex(x=>x.id===pt.id),ph=pt.segs.reduce((n,s)=>n+s.photos.length,0),mi=pt.segs.reduce((n,s)=>n+rmi(s),0);
-  $('#panel').innerHTML=`${partBtns(pt)}<p class="kick">Part ${k+1} of ${ps.length}</p><h2>${esc(pt.title)}</h2>
+  $('#panel').innerHTML=`${head(pt)}<p class="kick">Part ${k+1} of ${ps.length}</p><h2>${esc(pt.title)}</h2>
   <p class="meta">${esc(pspan(pt))}</p>
   <div class="stats"><div><b>${pt.segs.length}</b><span>stops</span></div><div><b>≈${mi.toLocaleString()}</b><span>miles</span></div><div><b>${ph}</b><span>photos</span></div></div>
   ${stopList(pt.segs)}`;
