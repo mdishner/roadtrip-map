@@ -1,0 +1,3060 @@
+{
+ "title": "The 2024 Road Trip",
+ "subtitle": "Matthew and Ruby, from Nashville to a new home in Portland, 2024",
+ "note": "Routes are drawn stop to stop, not turn by turn.",
+ "segments": [
+  {
+   "id": "beta",
+   "title": "Where it starts: the Dragonfly Beta",
+   "date": "2023-08-22",
+   "end": "2023-08-22",
+   "from": "Portland, OR",
+   "to": "Portland, OR",
+   "story": "This story really starts in Portland. The Dragonfly Beta went great, and after Dad died I was ready to move on. So I quit my job and started planning the trip.",
+   "soon": false,
+   "route": [
+    [
+     -122.68,
+     45.51
+    ],
+    [
+     -122.68,
+     45.51
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-4421.jpg",
+     "lat": 45.4911,
+     "lon": -122.6836,
+     "taken": "2023-08-22T07:45",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4422.jpg",
+     "lat": 45.5497,
+     "lon": -122.716,
+     "taken": "2023-08-22T07:45",
+     "caption": ""
+    }
+   ],
+   "kind": "home"
+  },
+  {
+   "id": "pack-walk",
+   "title": "Last walk with the Inglewood pack",
+   "date": "2023-09-24",
+   "end": "2023-09-24",
+   "from": "Portland, OR",
+   "to": "Nashville, TN",
+   "story": "One last walk with the Inglewood dog pack in Nashville.",
+   "soon": false,
+   "route": [
+    [
+     -122.68,
+     45.51
+    ],
+    [
+     -86.78,
+     36.16
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-6902.jpg",
+     "lat": 36.1992,
+     "lon": -86.7509,
+     "taken": "2023-09-24T09:32",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6904.jpg",
+     "lat": 36.1872,
+     "lon": -86.8188,
+     "taken": "2023-09-24T09:45",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6905.jpg",
+     "lat": 36.1988,
+     "lon": -86.777,
+     "taken": "2023-09-24T09:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6910.jpg",
+     "lat": 36.1863,
+     "lon": -86.7332,
+     "taken": "2023-09-24T09:08",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6911.jpg",
+     "lat": 36.133,
+     "lon": -86.7605,
+     "taken": "2023-09-24T09:58",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6916.jpg",
+     "lat": 36.1213,
+     "lon": -86.8257,
+     "taken": "2023-09-24T09:08",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6921.jpg",
+     "lat": 36.1456,
+     "lon": -86.7836,
+     "taken": "2023-09-24T10:16",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-6925.jpg",
+     "lat": 36.1812,
+     "lon": -86.7745,
+     "taken": "2023-09-24T10:17",
+     "caption": ""
+    }
+   ],
+   "kind": "home",
+   "mode": "fly"
+  },
+  {
+   "id": "build",
+   "title": "The build",
+   "date": "2023-11-12",
+   "end": "2024-01-27",
+   "from": "Nashville, TN",
+   "to": "Nashville, TN",
+   "story": "Turning the car into a home for Ruby and me: a sleeping platform, a car seat for Ruby, patches on my battle jacket, and a sealed tow hook for the kayak strap. The work paused for a tornado in December and a snowstorm in January.",
+   "soon": false,
+   "route": [
+    [
+     -86.78,
+     36.16
+    ],
+    [
+     -86.78,
+     36.16
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-4688.jpg",
+     "lat": 36.1835,
+     "lon": -86.7701,
+     "taken": "2023-11-12T09:45",
+     "caption": "Measuring for the sleeping platform"
+    },
+    {
+     "src": "photos/img-4715.jpg",
+     "lat": 36.1673,
+     "lon": -86.8213,
+     "taken": "2023-11-27T08:27",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4750.jpg",
+     "lat": 36.1474,
+     "lon": -86.7559,
+     "taken": "2023-12-09T16:23",
+     "caption": "Work paused for the tornado"
+    },
+    {
+     "src": "photos/img-4762.jpg",
+     "lat": 36.1805,
+     "lon": -86.8217,
+     "taken": "2023-12-09T16:30",
+     "caption": "Riding out the tornado warning"
+    },
+    {
+     "src": "photos/img-4765.jpg",
+     "lat": 36.1817,
+     "lon": -86.7583,
+     "taken": "2023-12-09T16:42",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4800.jpg",
+     "lat": 36.1813,
+     "lon": -86.7854,
+     "taken": "2023-12-11T10:12",
+     "caption": "Sewing patches on my battle jacket"
+    },
+    {
+     "src": "photos/img-4807.jpg",
+     "lat": 36.138,
+     "lon": -86.7796,
+     "taken": "2023-12-13T10:40",
+     "caption": "The sleeping platform build"
+    },
+    {
+     "src": "photos/img-4808.jpg",
+     "lat": 36.1258,
+     "lon": -86.7376,
+     "taken": "2023-12-14T11:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4817.jpg",
+     "lat": 36.1392,
+     "lon": -86.7799,
+     "taken": "2023-12-16T14:42",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4834.jpg",
+     "lat": 36.133,
+     "lon": -86.7756,
+     "taken": "2023-12-19T11:02",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4840.jpg",
+     "lat": 36.1657,
+     "lon": -86.7373,
+     "taken": "2023-12-19T11:03",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4841.jpg",
+     "lat": 36.1254,
+     "lon": -86.8139,
+     "taken": "2023-12-19T11:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4891.jpg",
+     "lat": 36.1644,
+     "lon": -86.8213,
+     "taken": "2023-12-27T12:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-4892.jpg",
+     "lat": 36.1585,
+     "lon": -86.7844,
+     "taken": "2023-12-27T12:34",
+     "caption": "Ready to roll"
+    },
+    {
+     "src": "photos/img-5023.jpg",
+     "lat": 36.141,
+     "lon": -86.7527,
+     "taken": "2024-01-19T15:40",
+     "caption": "Making Ruby's car seat"
+    },
+    {
+     "src": "photos/img-5029.jpg",
+     "lat": 36.1928,
+     "lon": -86.7927,
+     "taken": "2024-01-22T15:38",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5036.jpg",
+     "lat": 36.15,
+     "lon": -86.7867,
+     "taken": "2024-01-22T15:44",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5042.jpg",
+     "lat": 36.1374,
+     "lon": -86.8286,
+     "taken": "2024-01-22T15:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5056.jpg",
+     "lat": 36.1474,
+     "lon": -86.8078,
+     "taken": "2024-01-26T12:06",
+     "caption": "Sealing the tow hook for the kayak strap"
+    },
+    {
+     "src": "photos/img-5070.jpg",
+     "lat": 36.1982,
+     "lon": -86.8123,
+     "taken": "2024-01-27T20:00",
+     "caption": ""
+    }
+   ],
+   "kind": "home"
+  },
+  {
+   "id": "dry-run",
+   "title": "Dry run: Edisto Beach",
+   "date": "2024-01-30",
+   "end": "2024-02-05",
+   "from": "Nashville, TN",
+   "to": "Edisto Beach, SC",
+   "story": "The Low Country of South Carolina is one of the places I feel like I grew up in. Every summer Dad took us to the beach there, in college we would make weekend trips down, and in my adult years I kept going whenever I had the chance.",
+   "soon": false,
+   "route": [
+    [
+     -86.78,
+     36.16
+    ],
+    [
+     -84.39,
+     33.75
+    ],
+    [
+     -80.3,
+     32.5
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-5087.jpg",
+     "lat": 32.4705,
+     "lon": -80.3441,
+     "taken": "2024-01-30T17:09",
+     "caption": "Edisto Beach State Park set a high bar for all of the parks to come. The copse of trees in this photo is on the beach. I slept with the windows down (with window screens) and listened to the ocean waves... That is until the racoons came into camp to try and steal my bear box of dry dog food. They almost dragged it into the trees."
+    },
+    {
+     "src": "photos/img-5096.jpg",
+     "lat": 32.5168,
+     "lon": -80.366,
+     "taken": "2024-01-31T15:48",
+     "caption": "This AeroPress was my most valued kitchen accessory. The coffee was better than what I could make at home. Many cold rainy days were cheered up with this little gadget."
+    },
+    {
+     "src": "photos/img-5101.jpg",
+     "lat": 32.5542,
+     "lon": -80.3576,
+     "taken": "2024-02-01T15:41",
+     "caption": "This image kind of shocks me now... I look back at this version of myself and I cannot remember how it felt to be him."
+    },
+    {
+     "src": "photos/img-5108.jpg",
+     "lat": 32.4574,
+     "lon": -80.3515,
+     "taken": "2024-02-01T17:39",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5113.jpg",
+     "lat": 32.4891,
+     "lon": -80.3039,
+     "taken": "2024-02-01T17:39",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5118.jpg",
+     "lat": 32.5315,
+     "lon": -80.248,
+     "taken": "2024-02-01T17:45",
+     "caption": "To the left is the copse of trees (small forest) where the camp is located. Beyond that you can see the marsh which separates Edisto Island from the mainland."
+    },
+    {
+     "src": "photos/img-5123.jpg",
+     "lat": 32.5045,
+     "lon": -80.3431,
+     "taken": "2024-02-01T17:48",
+     "caption": "Vacuumed sealed water bottles are also a nice-to-have. Unfortunately I lost several on the trip, to my discomfort."
+    },
+    {
+     "src": "photos/img-5129.jpg",
+     "lat": 32.5054,
+     "lon": -80.2557,
+     "taken": "2024-02-01T17:49",
+     "caption": "Ruby is wanting a drink from the water bottle, she licks her lips and stares at it to let me know. I think this is why I kept buying expensive water bottles. She likes her water cold."
+    },
+    {
+     "src": "photos/img-5134.jpg",
+     "lat": 32.4543,
+     "lon": -80.235,
+     "taken": "2024-02-01T18:53",
+     "caption": "After dinner, Ruby's favorite spot to nap was always in the car with the windows up."
+    },
+    {
+     "src": "photos/img-5139.jpg",
+     "lat": 32.4529,
+     "lon": -80.3447,
+     "taken": "2024-02-02T10:12",
+     "caption": "The Edisto build. Not much changed after this test run, I changed kayaks to the Eddyline because it weighed half as much as the pink camo job in this picture for one..."
+    },
+    {
+     "src": "photos/img-5161.jpg",
+     "lat": 32.4404,
+     "lon": -80.3319,
+     "taken": "2024-02-02T15:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5167.jpg",
+     "lat": 32.4858,
+     "lon": -80.2361,
+     "taken": "2024-02-02T15:29",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-5173.jpg",
+     "lat": 32.4478,
+     "lon": -80.237,
+     "taken": "2024-02-03T11:40",
+     "caption": "Make note... we had a psychopath astromech droid with us the whole way."
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "depart",
+   "title": "Back home, then off we go",
+   "date": "2024-03-13",
+   "end": "2024-03-13",
+   "from": "Edisto Beach, SC",
+   "to": "Nashville, TN",
+   "story": "My last night in Nashville was kicked off with a Jenny Lewis concert at the Ryman Auditorium. I had (and still do have) a huge crush on this woman.\n\nThe Ryman opened in 1892 as the Union Gospel Tabernacle. Riverboat captain Thomas Ryman built it after the revivalist Sam Jones converted him. It was home to the Grand Ole Opry from 1943 to 1974, bluegrass was born on its stage in 1945 when Earl Scruggs played with Bill Monroe's Blue Grass Boys, and people still call it the Mother Church of Country Music.\n\nMore history: [The Ryman's story](https://ryman.com/history/) · [Did the Ryman used to be a church?](https://www.ryman.com/story/did-ryman-auditorium-used-to-be-a-church-)",
+   "soon": false,
+   "route": [
+    [
+     -80.3,
+     32.5
+    ],
+    [
+     -84.39,
+     33.75
+    ],
+    [
+     -86.78,
+     36.16
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0095.jpg",
+     "lat": 36.1344,
+     "lon": -86.7157,
+     "taken": "2024-03-13T12:03",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0104.jpg",
+     "lat": 36.2134,
+     "lon": -86.8398,
+     "taken": "2024-03-13T19:00",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0106.jpg",
+     "lat": 36.1998,
+     "lon": -86.84,
+     "taken": "2024-03-13T19:38",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0108.jpg",
+     "lat": 36.1365,
+     "lon": -86.7077,
+     "taken": "2024-03-13T22:10",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0111.jpg",
+     "lat": 36.1907,
+     "lon": -86.7097,
+     "taken": "2024-03-13T22:24",
+     "caption": ""
+    }
+   ],
+   "kind": "home"
+  },
+  {
+   "id": "tombigbee",
+   "title": "Down the Natchez Trace",
+   "date": "2024-03-14",
+   "end": "2024-03-17",
+   "from": "Nashville, TN",
+   "to": "Tombigbee State Park, MS",
+   "story": "Down the Natchez Trace to my first sacred mound: Mangum Mound, at milepost 45.7. It was built from a natural hill nearly 1,000 years ago and is still sacred to American Indian tribes today. The Trace itself has been a travel corridor for about 10,000 years. The Natchez, Chickasaw and Choctaw traded along it, and later, boatmen walked it home after selling their flatboats in Natchez. Today it's a 444-mile parkway between Natchez and Nashville.\n\nMore history: [Mangum Mound](https://www.nps.gov/places/mangum-mound.htm) · [Mounds along the Trace](https://www.nps.gov/natr/learn/historyculture/american-indian-mounds-along-the-natchez-trace-parkway.htm) · [History of the Natchez Trace](https://www.nps.gov/natr/learn/historyculture/index.htm)",
+   "soon": false,
+   "route": [
+    [
+     -86.78,
+     36.16
+    ],
+    [
+     -87.0,
+     35.95
+    ],
+    [
+     -87.75,
+     35.05
+    ],
+    [
+     -88.627,
+     34.234
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0112.jpg",
+     "lat": 34.2872,
+     "lon": -88.5843,
+     "taken": "2024-03-16T16:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0116.jpg",
+     "lat": 34.1998,
+     "lon": -88.64,
+     "taken": "2024-03-16T18:15",
+     "caption": "Stopping for a burger in Mississippi"
+    },
+    {
+     "src": "photos/img-0121.jpg",
+     "lat": 34.1995,
+     "lon": -88.6603,
+     "taken": "2024-03-17T12:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0126.jpg",
+     "lat": 34.2549,
+     "lon": -88.6591,
+     "taken": "2024-03-17T12:23",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0131.jpg",
+     "lat": 34.2854,
+     "lon": -88.6945,
+     "taken": "2024-03-17T17:02",
+     "caption": "My first Mississippian culture sacred mound. Mangum"
+    },
+    {
+     "src": "photos/img-0135.jpg",
+     "lat": 34.2223,
+     "lon": -88.5513,
+     "taken": "2024-03-17T17:06",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0141.jpg",
+     "lat": 34.192,
+     "lon": -88.6119,
+     "taken": "2024-03-17T17:08",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0146.jpg",
+     "lat": 34.2663,
+     "lon": -88.6706,
+     "taken": "2024-03-17T17:09",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "clear-springs",
+   "title": "Clear Springs, Louisiana",
+   "date": "2024-03-18",
+   "end": "2024-03-20",
+   "from": "Tombigbee State Park, MS",
+   "to": "Clear Springs, LA",
+   "story": "Clear Springs was beautiful, we drove in on a rainy gray day and woke up to this incredibly well manicured state park with these beautiful buildings from a century ago built by the CCC. So many of the places I stayed were there because of the CCC or other organizations setup during the Great Depression to make jobs available for Americans out of work.",
+   "soon": false,
+   "route": [
+    [
+     -88.627,
+     34.234
+    ],
+    [
+     -90.18,
+     32.3
+    ],
+    [
+     -93.1,
+     31.7
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0153.jpg",
+     "lat": 31.6813,
+     "lon": -93.1229,
+     "taken": "2024-03-18T17:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0157.jpg",
+     "lat": 31.642,
+     "lon": -93.0205,
+     "taken": "2024-03-18T17:21",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0162.jpg",
+     "lat": 31.7058,
+     "lon": -93.0639,
+     "taken": "2024-03-18T17:23",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0167.jpg",
+     "lat": 31.7019,
+     "lon": -93.0441,
+     "taken": "2024-03-18T18:43",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0172.jpg",
+     "lat": 31.7199,
+     "lon": -93.1107,
+     "taken": "2024-03-18T18:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0176.jpg",
+     "lat": 31.7296,
+     "lon": -93.1137,
+     "taken": "2024-03-19T07:29",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0182.jpg",
+     "lat": 31.6401,
+     "lon": -93.0961,
+     "taken": "2024-03-20T17:10",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0187.jpg",
+     "lat": 31.69,
+     "lon": -93.0585,
+     "taken": "2024-03-20T18:08",
+     "caption": "Food became simple, a protein and a pepper or a sweet potato became the routine."
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "cooper",
+   "title": "Cooper Lake, Texas",
+   "date": "2024-03-21",
+   "end": "2024-03-25",
+   "from": "Clear Springs, LA",
+   "to": "Cooper Lake State Park, TX",
+   "story": "Cooper Lake Texas was when the trip finally started to catch up with us. We were tired from living on the road for a couple of weeks by this point and we were both starting to wonder if we had made a mistake.",
+   "soon": false,
+   "route": [
+    [
+     -93.1,
+     31.7
+    ],
+    [
+     -93.75,
+     32.52
+    ],
+    [
+     -95.647,
+     33.297
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0195.jpg",
+     "lat": 33.3416,
+     "lon": -95.6144,
+     "taken": "2024-03-22T15:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0196.jpg",
+     "lat": 33.3011,
+     "lon": -95.7164,
+     "taken": "2024-03-22T15:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0199.jpg",
+     "lat": 33.2694,
+     "lon": -95.5781,
+     "taken": "2024-03-24T15:09",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0200.jpg",
+     "lat": 33.3103,
+     "lon": -95.5727,
+     "taken": "2024-03-24T15:09",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0202.jpg",
+     "lat": 33.2582,
+     "lon": -95.6654,
+     "taken": "2024-03-24T15:09",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0208.jpg",
+     "lat": 33.2393,
+     "lon": -95.5873,
+     "taken": "2024-03-24T15:34",
+     "caption": "Chores took up so much of my time. Setting up camp, making food, cleaning up the camp, and even washing socks..."
+    },
+    {
+     "src": "photos/img-0209.jpg",
+     "lat": 33.2915,
+     "lon": -95.6352,
+     "taken": "2024-03-24T19:29",
+     "caption": "And if it rains while they are drying? Tough"
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "mineral-wells",
+   "title": "Lake Mineral Wells",
+   "date": "2024-03-25",
+   "end": "2024-03-28",
+   "from": "Cooper Lake State Park, TX",
+   "to": "Lake Mineral Wells State Park, TX",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -95.647,
+     33.297
+    ],
+    [
+     -96.8,
+     32.78
+    ],
+    [
+     -98.043,
+     32.812
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0212.jpg",
+     "lat": 32.8038,
+     "lon": -98.0914,
+     "taken": "2024-03-25T18:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0214.jpg",
+     "lat": 32.856,
+     "lon": -98.0433,
+     "taken": "2024-03-25T23:15",
+     "caption": "I was so tired by the time we got to Lake Mineral Wells that I spent the night of the solar eclipse looking out the back porthole of my car while in bed."
+    },
+    {
+     "src": "photos/img-0215.jpg",
+     "lat": 32.7522,
+     "lon": -98.0813,
+     "taken": "2024-03-25T23:15",
+     "caption": "I had been having a rough time since Cooper Lake and I was feeling down but something about this night changed everything. Looking out this porthole like window of my car... I understood for the first time what this trip was about. It was about discovery and discovery is hard (yet necessary) work."
+    },
+    {
+     "src": "photos/img-0216.jpg",
+     "lat": 32.8444,
+     "lon": -97.9905,
+     "taken": "2024-03-26T08:59",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0217.jpg",
+     "lat": 32.8602,
+     "lon": -98.06,
+     "taken": "2024-03-26T08:59",
+     "caption": "Yep, the lake was right there."
+    },
+    {
+     "src": "photos/img-0220.jpg",
+     "lat": 32.8649,
+     "lon": -97.9654,
+     "taken": "2024-03-26T17:15",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0221.jpg",
+     "lat": 32.7684,
+     "lon": -97.9921,
+     "taken": "2024-03-26T17:15",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0223.jpg",
+     "lat": 32.7546,
+     "lon": -98.0053,
+     "taken": "2024-03-26T17:27",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0224.jpg",
+     "lat": 32.765,
+     "lon": -97.9642,
+     "taken": "2024-03-26T17:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0226.jpg",
+     "lat": 32.8087,
+     "lon": -98.0948,
+     "taken": "2024-03-27T10:53",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "amarillo",
+   "title": "Amarillo: first hotel stay",
+   "date": "2024-03-29",
+   "end": "2024-03-30",
+   "from": "Lake Mineral Wells State Park, TX",
+   "to": "Amarillo, TX",
+   "story": "The first hotel stay of the trip, on the way to Santa Fe: a night in Amarillo to wash clothes and clean the car.",
+   "soon": false,
+   "route": [
+    [
+     -98.043,
+     32.812
+    ],
+    [
+     -101.83,
+     35.22
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0230.jpg",
+     "lat": 35.2104,
+     "lon": -101.8925,
+     "taken": "2024-03-29T15:36",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0231.jpg",
+     "lat": 35.183,
+     "lon": -101.8644,
+     "taken": "2024-03-29T15:36",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0232.jpg",
+     "lat": 35.2303,
+     "lon": -101.8614,
+     "taken": "2024-03-29T15:36",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0234.jpg",
+     "lat": 35.2368,
+     "lon": -101.7961,
+     "taken": "2024-03-29T15:41",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0237.jpg",
+     "lat": 35.2134,
+     "lon": -101.8601,
+     "taken": "2024-03-30T10:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0239.jpg",
+     "lat": 35.2453,
+     "lon": -101.8982,
+     "taken": "2024-03-30T17:52",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0240.jpg",
+     "lat": 35.2358,
+     "lon": -101.8636,
+     "taken": "2024-03-30T17:52",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "santa-fe-1",
+   "title": "Santa Fe",
+   "date": "2024-03-31",
+   "end": "2024-04-03",
+   "from": "Amarillo, TX",
+   "to": "Santa Fe, NM",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -101.83,
+     35.22
+    ],
+    [
+     -105.938,
+     35.687
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0242.jpg",
+     "lat": 35.7111,
+     "lon": -105.9602,
+     "taken": "2024-03-31T16:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0243.jpg",
+     "lat": 35.6526,
+     "lon": -105.9772,
+     "taken": "2024-03-31T17:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0248.jpg",
+     "lat": 35.6447,
+     "lon": -105.9218,
+     "taken": "2024-03-31T18:13",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0249.jpg",
+     "lat": 35.6749,
+     "lon": -105.9498,
+     "taken": "2024-03-31T18:14",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0254.jpg",
+     "lat": 35.686,
+     "lon": -105.9515,
+     "taken": "2024-03-31T18:16",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0257.jpg",
+     "lat": 35.7084,
+     "lon": -105.8666,
+     "taken": "2024-03-31T18:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0258.jpg",
+     "lat": 35.6324,
+     "lon": -105.9966,
+     "taken": "2024-03-31T18:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0261.jpg",
+     "lat": 35.7069,
+     "lon": -105.9751,
+     "taken": "2024-03-31T18:32",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0263.jpg",
+     "lat": 35.6444,
+     "lon": -105.9723,
+     "taken": "2024-03-31T19:42",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0265.jpg",
+     "lat": 35.7259,
+     "lon": -105.9732,
+     "taken": "2024-04-01T08:46",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0267.jpg",
+     "lat": 35.6337,
+     "lon": -105.9672,
+     "taken": "2024-04-01T09:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0274.jpg",
+     "lat": 35.7097,
+     "lon": -105.8667,
+     "taken": "2024-04-02T08:13",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0272.jpg",
+     "lat": 35.7345,
+     "lon": -105.9261,
+     "taken": "2024-04-02T08:13",
+     "caption": "No matter what, we played ball"
+    },
+    {
+     "src": "photos/img-0277.jpg",
+     "lat": 35.6674,
+     "lon": -105.9679,
+     "taken": "2024-04-02T12:57",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0283.jpg",
+     "lat": 35.6846,
+     "lon": -105.8595,
+     "taken": "2024-04-03T16:12",
+     "caption": "Sunspot"
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "mill-ridge",
+   "title": "Mill Ridge and White Sands",
+   "date": "2024-04-04",
+   "end": "2024-04-05",
+   "from": "Santa Fe, NM",
+   "to": "Mill Ridge, NM",
+   "story": "Part of the Sunspot Solar Observatory\n\nThis bluff overlooking Alamogordo was recommended to me by a local. I had to drive up a truck runoff, go through a fence for cattle and drive a broken and rough road to find it.\n\nMy first ghost town, somewhere between Santa Fe and Alamogordo",
+   "soon": false,
+   "route": [
+    [
+     -105.938,
+     35.687
+    ],
+    [
+     -105.95,
+     34.4
+    ],
+    [
+     -105.912,
+     32.957
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0293.jpg",
+     "lat": 33.0158,
+     "lon": -105.9204,
+     "taken": "2024-04-04T13:44",
+     "caption": "Sunspot"
+    },
+    {
+     "src": "photos/img-0300.jpg",
+     "lat": 32.9532,
+     "lon": -105.9297,
+     "taken": "2024-04-04T13:49",
+     "caption": "Sunspot"
+    },
+    {
+     "src": "photos/img-0309.jpg",
+     "lat": 32.9682,
+     "lon": -105.9716,
+     "taken": "2024-04-04T13:58",
+     "caption": "Sunspot"
+    },
+    {
+     "src": "photos/img-0316.jpg",
+     "lat": 33.0057,
+     "lon": -105.8496,
+     "taken": "2024-04-04T14:43",
+     "caption": "Sunspot"
+    },
+    {
+     "src": "photos/img-0327.jpg",
+     "lat": 32.9533,
+     "lon": -105.8659,
+     "taken": "2024-04-04T14:55",
+     "caption": "Sunspot"
+    },
+    {
+     "src": "photos/img-0328.jpg",
+     "lat": 32.9284,
+     "lon": -105.8793,
+     "taken": "2024-04-04T16:02",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0332.jpg",
+     "lat": 33.0017,
+     "lon": -105.9623,
+     "taken": "2024-04-04T16:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0336.jpg",
+     "lat": 32.9323,
+     "lon": -105.8859,
+     "taken": "2024-04-04T16:50",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0335.jpg",
+     "lat": 32.9916,
+     "lon": -105.9384,
+     "taken": "2024-04-04T16:50",
+     "caption": ""
+    },
+    {
+     "src": "photos/p4040216.jpg",
+     "lat": 32.9795,
+     "lon": -105.898,
+     "taken": "2024-04-04T17:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0338.jpg",
+     "lat": 32.9815,
+     "lon": -105.8415,
+     "taken": "2024-04-04T18:01",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0342.jpg",
+     "lat": 32.9798,
+     "lon": -105.8734,
+     "taken": "2024-04-04T18:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0346.jpg",
+     "lat": 32.9642,
+     "lon": -105.9387,
+     "taken": "2024-04-04T19:26",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0345.jpg",
+     "lat": 32.9395,
+     "lon": -105.8351,
+     "taken": "2024-04-04T19:26",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0353.jpg",
+     "lat": 32.909,
+     "lon": -105.9479,
+     "taken": "2024-04-04T21:35",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0355.jpg",
+     "lat": 32.9791,
+     "lon": -105.8498,
+     "taken": "2024-04-05T10:41",
+     "caption": "White Sands"
+    },
+    {
+     "src": "photos/img-0358.jpg",
+     "lat": 32.9336,
+     "lon": -105.862,
+     "taken": "2024-04-05T10:41",
+     "caption": "White Sands"
+    },
+    {
+     "src": "photos/img-0362.jpg",
+     "lat": 32.9294,
+     "lon": -105.9633,
+     "taken": "2024-04-05T10:43",
+     "caption": "White sands was cool but there were tourists everywhere and I was itching to get back to Santa Fe. I had only been in the desert for a few days and I already felt dried out."
+    },
+    {
+     "src": "photos/img-0368.jpg",
+     "lat": 32.9119,
+     "lon": -105.8766,
+     "taken": "2024-04-05T13:57",
+     "caption": "A ghost town in New Mexico"
+    },
+    {
+     "src": "photos/img-0371.jpg",
+     "lat": 32.9432,
+     "lon": -105.8538,
+     "taken": "2024-04-05T13:57",
+     "caption": "A ghost town in New Mexico"
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "santa-fe-2",
+   "title": "Back to Santa Fe",
+   "date": "2024-04-06",
+   "end": "2024-04-10",
+   "from": "Mill Ridge, NM",
+   "to": "Santa Fe, NM",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -105.912,
+     32.957
+    ],
+    [
+     -105.95,
+     34.4
+    ],
+    [
+     -105.938,
+     35.687
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0429.jpg",
+     "lat": 35.7139,
+     "lon": -105.9244,
+     "taken": "2024-04-06T20:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0450.jpg",
+     "lat": 35.6577,
+     "lon": -105.8805,
+     "taken": "2024-04-07T20:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0453.jpg",
+     "lat": 35.7307,
+     "lon": -105.8715,
+     "taken": "2024-04-07T20:55",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0431.jpg",
+     "lat": 35.7131,
+     "lon": -105.9292,
+     "taken": "2024-04-08T12:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0435.jpg",
+     "lat": 35.6418,
+     "lon": -106.0016,
+     "taken": "2024-04-08T17:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0456.jpg",
+     "lat": 35.6345,
+     "lon": -105.8938,
+     "taken": "2024-04-09T11:51",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0459.jpg",
+     "lat": 35.723,
+     "lon": -105.8869,
+     "taken": "2024-04-09T11:52",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0447.jpg",
+     "lat": 35.7252,
+     "lon": -105.8595,
+     "taken": "2024-04-10T20:31",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "durango",
+   "title": "Durango",
+   "date": "2024-04-11",
+   "end": "2024-04-12",
+   "from": "Santa Fe, NM",
+   "to": "Durango, CO",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -105.938,
+     35.687
+    ],
+    [
+     -106.5,
+     36.7
+    ],
+    [
+     -107.88,
+     37.275
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0460.jpg",
+     "lat": 37.2702,
+     "lon": -107.9177,
+     "taken": "2024-04-11T17:18",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0465.jpg",
+     "lat": 37.3004,
+     "lon": -107.839,
+     "taken": "2024-04-11T17:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0469.jpg",
+     "lat": 37.2909,
+     "lon": -107.9212,
+     "taken": "2024-04-11T17:23",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0474.jpg",
+     "lat": 37.273,
+     "lon": -107.8043,
+     "taken": "2024-04-11T17:24",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0478.jpg",
+     "lat": 37.2631,
+     "lon": -107.8858,
+     "taken": "2024-04-11T17:27",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0483.jpg",
+     "lat": 37.3314,
+     "lon": -107.8642,
+     "taken": "2024-04-11T17:29",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0488.jpg",
+     "lat": 37.3205,
+     "lon": -107.9573,
+     "taken": "2024-04-11T18:11",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0493.jpg",
+     "lat": 37.242,
+     "lon": -107.8458,
+     "taken": "2024-04-11T18:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0498.jpg",
+     "lat": 37.3051,
+     "lon": -107.8312,
+     "taken": "2024-04-11T18:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0503.jpg",
+     "lat": 37.2551,
+     "lon": -107.9162,
+     "taken": "2024-04-11T18:51",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0507.jpg",
+     "lat": 37.219,
+     "lon": -107.9221,
+     "taken": "2024-04-11T18:52",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0512.jpg",
+     "lat": 37.3066,
+     "lon": -107.829,
+     "taken": "2024-04-11T18:54",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0516.jpg",
+     "lat": 37.2948,
+     "lon": -107.8276,
+     "taken": "2024-04-11T18:56",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "mesa-verde",
+   "title": "Mesa Verde",
+   "date": "2024-04-13",
+   "end": "2024-04-15",
+   "from": "Durango, CO",
+   "to": "Mesa Verde, CO",
+   "story": "On the way down from Mesa Verde, this storm blew in with hail and snow. It was incredible to see the power of this thing roll over the valley.",
+   "soon": false,
+   "route": [
+    [
+     -107.88,
+     37.275
+    ],
+    [
+     -108.42,
+     37.3
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0521.jpg",
+     "lat": 37.3307,
+     "lon": -108.3924,
+     "taken": "2024-04-13T13:58",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0530.jpg",
+     "lat": 37.3335,
+     "lon": -108.4093,
+     "taken": "2024-04-13T17:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0537.jpg",
+     "lat": 37.288,
+     "lon": -108.3793,
+     "taken": "2024-04-13T17:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0544.jpg",
+     "lat": 37.3029,
+     "lon": -108.4911,
+     "taken": "2024-04-14T08:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0550.jpg",
+     "lat": 37.2769,
+     "lon": -108.4207,
+     "taken": "2024-04-14T10:13",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0557.jpg",
+     "lat": 37.2517,
+     "lon": -108.3731,
+     "taken": "2024-04-14T11:35",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0568.jpg",
+     "lat": 37.342,
+     "lon": -108.4771,
+     "taken": "2024-04-14T13:45",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0574.jpg",
+     "lat": 37.3429,
+     "lon": -108.3921,
+     "taken": "2024-04-14T13:48",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0581.jpg",
+     "lat": 37.3202,
+     "lon": -108.4723,
+     "taken": "2024-04-14T13:53",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0588.jpg",
+     "lat": 37.3404,
+     "lon": -108.494,
+     "taken": "2024-04-14T15:15",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0594.jpg",
+     "lat": 37.3348,
+     "lon": -108.3923,
+     "taken": "2024-04-14T15:15",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0601.jpg",
+     "lat": 37.3595,
+     "lon": -108.4701,
+     "taken": "2024-04-14T16:00",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0616.jpg",
+     "lat": 37.2471,
+     "lon": -108.4135,
+     "taken": "2024-04-14T16:23",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0631.jpg",
+     "lat": 37.3485,
+     "lon": -108.4653,
+     "taken": "2024-04-15T13:04",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0632.jpg",
+     "lat": 37.3288,
+     "lon": -108.3531,
+     "taken": "2024-04-15T13:04",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0633.jpg",
+     "lat": 37.2895,
+     "lon": -108.3745,
+     "taken": "2024-04-15T13:04",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0634.jpg",
+     "lat": 37.2444,
+     "lon": -108.497,
+     "taken": "2024-04-15T13:04",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0635.jpg",
+     "lat": 37.2438,
+     "lon": -108.3783,
+     "taken": "2024-04-15T13:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0636.jpg",
+     "lat": 37.3166,
+     "lon": -108.4941,
+     "taken": "2024-04-15T13:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0637.jpg",
+     "lat": 37.3136,
+     "lon": -108.4136,
+     "taken": "2024-04-15T13:05",
+     "caption": ""
+    }
+   ],
+   "kind": "park"
+  },
+  {
+   "id": "durango-2",
+   "title": "Back to Durango to rest",
+   "date": "2024-04-16",
+   "end": "2024-04-22",
+   "from": "Mesa Verde, CO",
+   "to": "Durango, CO",
+   "story": "After Mesa Verde, I came back to Durango to rest and recoup again.",
+   "soon": false,
+   "route": [
+    [
+     -108.42,
+     37.3
+    ],
+    [
+     -107.88,
+     37.275
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0639.jpg",
+     "lat": 37.3238,
+     "lon": -107.9387,
+     "taken": "2024-04-16T08:18",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0640.jpg",
+     "lat": 37.2585,
+     "lon": -107.918,
+     "taken": "2024-04-16T08:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0643.jpg",
+     "lat": 37.272,
+     "lon": -107.8087,
+     "taken": "2024-04-17T09:24",
+     "caption": "When I did have to get a hotel, any hotel with a charger got first look."
+    },
+    {
+     "src": "photos/img-0650.jpg",
+     "lat": 37.2553,
+     "lon": -107.9209,
+     "taken": "2024-04-18T21:07",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0651.jpg",
+     "lat": 37.2429,
+     "lon": -107.8603,
+     "taken": "2024-04-18T21:30",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0653.jpg",
+     "lat": 37.2923,
+     "lon": -107.8106,
+     "taken": "2024-04-18T21:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0658.jpg",
+     "lat": 37.3331,
+     "lon": -107.8727,
+     "taken": "2024-04-19T11:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0663.jpg",
+     "lat": 37.2709,
+     "lon": -107.9498,
+     "taken": "2024-04-19T19:24",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0666.jpg",
+     "lat": 37.2678,
+     "lon": -107.9268,
+     "taken": "2024-04-20T09:58",
+     "caption": "Ruby got a bath in Durango. With soap and everything!"
+    },
+    {
+     "src": "photos/img-0667.jpg",
+     "lat": 37.3068,
+     "lon": -107.8945,
+     "taken": "2024-04-20T09:58",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0669.jpg",
+     "lat": 37.2777,
+     "lon": -107.9081,
+     "taken": "2024-04-20T18:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0680.jpg",
+     "lat": 37.2731,
+     "lon": -107.9488,
+     "taken": "2024-04-21T14:52",
+     "caption": "My first dry suit! It came in handy when I got to the Pacific."
+    },
+    {
+     "src": "photos/img-0690.jpg",
+     "lat": 37.2241,
+     "lon": -107.8553,
+     "taken": "2024-04-21T20:35",
+     "caption": "This is a picture I took in Durango... I was going to stay a while so I decided to fire up my dating app and I needed some new pics."
+    },
+    {
+     "src": "photos/img-0904.jpg",
+     "lat": 37.2534,
+     "lon": -107.906,
+     "taken": "2024-04-21T22:30",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "moab",
+   "title": "Moab and Arches",
+   "date": "2024-04-23",
+   "end": "2024-04-23",
+   "from": "Durango, CO",
+   "to": "Moab, UT",
+   "story": "Utah was beautiful, and I hardly took a picture. At Arches I was just soaking it in, and I hurried through the rest. I felt like an outsider there, more than anywhere else on the trip, and I think some of that was my own baggage. I want to go back some day.",
+   "soon": false,
+   "route": [
+    [
+     -107.88,
+     37.275
+    ],
+    [
+     -108.6,
+     37.35
+    ],
+    [
+     -109.34,
+     37.87
+    ],
+    [
+     -109.55,
+     38.573
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0907.jpg",
+     "lat": 38.5722,
+     "lon": -109.5669,
+     "taken": "2024-04-23T16:22",
+     "caption": "That's Delicate Arch up on the ridge behind me. It was too hot that day to make the climb, but I would have done it anyway if national parks allowed dogs. That was a problem for me the whole trip. Ruby is a legit service dog, but I didn't want to lock horns with a federal employee over it, so we could stay."
+    }
+   ],
+   "kind": "park"
+  },
+  {
+   "id": "bryce",
+   "title": "Bryce (we tried)",
+   "date": "2024-04-24",
+   "end": "2024-04-24",
+   "from": "Moab, UT",
+   "to": "Bryce Canyon, UT",
+   "story": "",
+   "soon": true,
+   "route": [
+    [
+     -109.55,
+     38.573
+    ],
+    [
+     -111.0,
+     38.4
+    ],
+    [
+     -112.17,
+     37.63
+    ]
+   ],
+   "photos": [],
+   "kind": "park"
+  },
+  {
+   "id": "zion",
+   "title": "Outside Zion",
+   "date": "2024-04-24",
+   "end": "2024-04-24",
+   "from": "Bryce Canyon, UT",
+   "to": "Zion, UT",
+   "story": "",
+   "soon": true,
+   "route": [
+    [
+     -112.17,
+     37.63
+    ],
+    [
+     -112.99,
+     37.19
+    ]
+   ],
+   "photos": [],
+   "kind": "park"
+  },
+  {
+   "id": "vegas",
+   "title": "Las Vegas",
+   "date": "2024-04-25",
+   "end": "2024-04-28",
+   "from": "Zion, UT",
+   "to": "Las Vegas, NV",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -112.99,
+     37.19
+    ],
+    [
+     -113.58,
+     37.1
+    ],
+    [
+     -115.17,
+     36.13
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0909.jpg",
+     "lat": 36.0787,
+     "lon": -115.1781,
+     "taken": "2024-04-25T16:54",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0924.jpg",
+     "taken": "2024-04-25T18:26",
+     "caption": "",
+     "lat": 36.0801,
+     "lon": -115.2348
+    },
+    {
+     "src": "photos/img-0925.jpg",
+     "taken": "2024-04-25T22:22",
+     "caption": "",
+     "lat": 36.1304,
+     "lon": -115.1511
+    },
+    {
+     "src": "photos/img-0926.jpg",
+     "taken": "2024-04-26T12:39",
+     "caption": "",
+     "lat": 36.1081,
+     "lon": -115.129
+    },
+    {
+     "src": "photos/img-0928.jpg",
+     "lat": 36.1634,
+     "lon": -115.238,
+     "taken": "2024-04-26T16:46",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0927.jpg",
+     "taken": "2024-04-26T16:46",
+     "caption": "",
+     "lat": 36.1891,
+     "lon": -115.2489
+    },
+    {
+     "src": "photos/img-0932.jpg",
+     "lat": 36.0916,
+     "lon": -115.2318,
+     "taken": "2024-04-26T20:40",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0930.jpg",
+     "taken": "2024-04-26T20:40",
+     "caption": "",
+     "lat": 36.178,
+     "lon": -115.1794
+    },
+    {
+     "src": "photos/img-0937.jpg",
+     "lat": 36.1708,
+     "lon": -115.2008,
+     "taken": "2024-04-27T20:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0938.jpg",
+     "taken": "2024-04-27T21:55",
+     "caption": "",
+     "lat": 36.1014,
+     "lon": -115.1157
+    },
+    {
+     "src": "photos/img-0940.jpg",
+     "taken": "2024-04-27T21:58",
+     "caption": "",
+     "lat": 36.0889,
+     "lon": -115.2354
+    },
+    {
+     "src": "photos/img-0943.jpg",
+     "lat": 36.1468,
+     "lon": -115.1514,
+     "taken": "2024-04-28T10:11",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-0945.jpg",
+     "taken": "2024-04-28T10:12",
+     "caption": "",
+     "lat": 36.1261,
+     "lon": -115.1139
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "death-valley",
+   "title": "Death Valley",
+   "date": "2024-04-28",
+   "end": "2024-04-30",
+   "from": "Las Vegas, NV",
+   "to": "Death Valley, CA",
+   "story": "Definitely the best stop on the trip. The desert was in bloom. When people talk about the beauty of the desert, I now know what they mean.",
+   "soon": false,
+   "route": [
+    [
+     -115.17,
+     36.13
+    ],
+    [
+     -116.82,
+     36.45
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-0962.jpg",
+     "lat": 36.4984,
+     "lon": -116.8328,
+     "taken": "2024-04-28T16:51",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0967.jpg",
+     "lat": 36.4699,
+     "lon": -116.8946,
+     "taken": "2024-04-28T16:52",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0972.jpg",
+     "lat": 36.4541,
+     "lon": -116.8645,
+     "taken": "2024-04-28T16:52",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0976.jpg",
+     "lat": 36.4584,
+     "lon": -116.8746,
+     "taken": "2024-04-28T16:53",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0981.jpg",
+     "lat": 36.4971,
+     "lon": -116.755,
+     "taken": "2024-04-28T17:04",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0986.jpg",
+     "lat": 36.3964,
+     "lon": -116.8595,
+     "taken": "2024-04-28T17:38",
+     "caption": "Arriving at Echo Canyon"
+    },
+    {
+     "src": "photos/img-0998.jpg",
+     "lat": 36.4131,
+     "lon": -116.7624,
+     "taken": "2024-04-29T07:52",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1005.jpg",
+     "lat": 36.472,
+     "lon": -116.862,
+     "taken": "2024-04-29T07:52",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1011.jpg",
+     "lat": 36.4579,
+     "lon": -116.8135,
+     "taken": "2024-04-29T08:15",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1017.jpg",
+     "lat": 36.5046,
+     "lon": -116.7723,
+     "taken": "2024-04-29T08:55",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1024.jpg",
+     "lat": 36.4207,
+     "lon": -116.7623,
+     "taken": "2024-04-29T11:03",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1027.jpg",
+     "taken": "2024-04-29T17:26",
+     "caption": "Dante's View panorama: the superbloom. It looked like a fairyland of flowers in every color, and the photo doesn't do it justice.",
+     "lat": 36.4031,
+     "lon": -116.8073
+    },
+    {
+     "src": "photos/img-1030.jpg",
+     "lat": 36.3993,
+     "lon": -116.7873,
+     "taken": "2024-04-29T17:27",
+     "caption": "Dante's View"
+    },
+    {
+     "src": "photos/img-1036.jpg",
+     "lat": 36.4029,
+     "lon": -116.8423,
+     "taken": "2024-04-29T17:28",
+     "caption": "Dante's View"
+    },
+    {
+     "src": "photos/img-1042.jpg",
+     "lat": 36.5047,
+     "lon": -116.797,
+     "taken": "2024-04-29T17:29",
+     "caption": "Dante's View"
+    },
+    {
+     "src": "photos/img-1048.jpg",
+     "lat": 36.4825,
+     "lon": -116.7697,
+     "taken": "2024-04-29T17:30",
+     "caption": "Devil's lookout"
+    },
+    {
+     "src": "photos/img-1061.jpg",
+     "lat": 36.4947,
+     "lon": -116.7633,
+     "taken": "2024-04-29T19:36",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1068.jpg",
+     "lat": 36.5028,
+     "lon": -116.8074,
+     "taken": "2024-04-29T19:38",
+     "caption": "Echo Canyon"
+    },
+    {
+     "src": "photos/img-1074.jpg",
+     "lat": 36.4801,
+     "lon": -116.7936,
+     "taken": "2024-04-30T09:06",
+     "caption": "Devil's Cornfield"
+    },
+    {
+     "src": "photos/img-1053.jpg",
+     "lat": 36.5057,
+     "lon": -116.8779,
+     "taken": "2024-04-30T09:44",
+     "caption": "Dante's View"
+    },
+    {
+     "src": "photos/img-1083.jpg",
+     "lat": 36.3985,
+     "lon": -116.8141,
+     "taken": "2024-04-30T10:13",
+     "caption": "Devil's Cornfield"
+    }
+   ],
+   "kind": "park"
+  },
+  {
+   "id": "malibu",
+   "title": "Malibu Creek",
+   "date": "2024-05-01",
+   "end": "2024-05-04",
+   "from": "Death Valley, CA",
+   "to": "Malibu Creek State Park, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -116.82,
+     36.45
+    ],
+    [
+     -117.9,
+     36.0
+    ],
+    [
+     -118.9,
+     35.3
+    ],
+    [
+     -118.85,
+     34.8
+    ],
+    [
+     -118.55,
+     34.4
+    ],
+    [
+     -118.73,
+     34.1
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1096.jpg",
+     "lat": 34.057,
+     "lon": -118.7868,
+     "taken": "2024-05-02T14:26",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1097.jpg",
+     "lat": 34.0751,
+     "lon": -118.6736,
+     "taken": "2024-05-02T14:26",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1099.jpg",
+     "lat": 34.1021,
+     "lon": -118.8049,
+     "taken": "2024-05-03T08:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1100.jpg",
+     "lat": 34.0767,
+     "lon": -118.741,
+     "taken": "2024-05-03T08:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1102.jpg",
+     "lat": 34.1276,
+     "lon": -118.7783,
+     "taken": "2024-05-03T08:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1103.jpg",
+     "lat": 34.0724,
+     "lon": -118.7823,
+     "taken": "2024-05-03T08:54",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1104.jpg",
+     "lat": 34.1234,
+     "lon": -118.7539,
+     "taken": "2024-05-03T10:51",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1106.jpg",
+     "lat": 34.1597,
+     "lon": -118.7041,
+     "taken": "2024-05-03T14:32",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1107.jpg",
+     "lat": 34.0545,
+     "lon": -118.6782,
+     "taken": "2024-05-03T14:32",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1108.jpg",
+     "lat": 34.0771,
+     "lon": -118.7644,
+     "taken": "2024-05-04T11:34",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1110.jpg",
+     "lat": 34.0889,
+     "lon": -118.7018,
+     "taken": "2024-05-04T11:35",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1111.jpg",
+     "lat": 34.1005,
+     "lon": -118.7975,
+     "taken": "2024-05-04T11:46",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1113.jpg",
+     "lat": 34.048,
+     "lon": -118.713,
+     "taken": "2024-05-04T11:51",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1114.jpg",
+     "lat": 34.0595,
+     "lon": -118.6635,
+     "taken": "2024-05-04T11:51",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "havasu",
+   "title": "Lake Havasu",
+   "date": "2024-05-05",
+   "end": "2024-05-08",
+   "from": "Malibu Creek State Park, CA",
+   "to": "Lake Havasu, AZ",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -118.73,
+     34.1
+    ],
+    [
+     -116.0,
+     34.4
+    ],
+    [
+     -114.17,
+     34.355
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1125.jpg",
+     "lat": 34.2976,
+     "lon": -114.1929,
+     "taken": "2024-05-08T17:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1126.jpg",
+     "lat": 34.3385,
+     "lon": -114.1637,
+     "taken": "2024-05-08T17:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1127.jpg",
+     "lat": 34.3756,
+     "lon": -114.2447,
+     "taken": "2024-05-08T17:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1128.jpg",
+     "lat": 34.3924,
+     "lon": -114.2418,
+     "taken": "2024-05-08T17:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1129.jpg",
+     "lat": 34.3341,
+     "lon": -114.2175,
+     "taken": "2024-05-08T17:52",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1130.jpg",
+     "lat": 34.3413,
+     "lon": -114.1416,
+     "taken": "2024-05-08T17:52",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1131.jpg",
+     "lat": 34.3419,
+     "lon": -114.1741,
+     "taken": "2024-05-08T17:52",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "grand-canyon",
+   "title": "Grand Canyon",
+   "date": "2024-05-09",
+   "end": "2024-05-11",
+   "from": "Lake Havasu, AZ",
+   "to": "Grand Canyon, AZ",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -114.17,
+     34.355
+    ],
+    [
+     -112.45,
+     35.25
+    ],
+    [
+     -112.12,
+     36.05
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1135.jpg",
+     "lat": 36.0475,
+     "lon": -112.1522,
+     "taken": "2024-05-10T12:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1140.jpg",
+     "lat": 36.026,
+     "lon": -112.1529,
+     "taken": "2024-05-10T12:21",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1146.jpg",
+     "lat": 36.0075,
+     "lon": -112.0535,
+     "taken": "2024-05-10T12:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1151.jpg",
+     "lat": 36.0762,
+     "lon": -112.0762,
+     "taken": "2024-05-10T12:30",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1157.jpg",
+     "lat": 36.071,
+     "lon": -112.1423,
+     "taken": "2024-05-10T12:30",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1162.jpg",
+     "lat": 36.03,
+     "lon": -112.0477,
+     "taken": "2024-05-10T12:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1167.jpg",
+     "lat": 36.0764,
+     "lon": -112.1574,
+     "taken": "2024-05-10T12:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1173.jpg",
+     "lat": 36.0904,
+     "lon": -112.0903,
+     "taken": "2024-05-10T12:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1178.jpg",
+     "lat": 35.9924,
+     "lon": -112.1709,
+     "taken": "2024-05-10T12:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1183.jpg",
+     "lat": 36.0759,
+     "lon": -112.0637,
+     "taken": "2024-05-10T18:25",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1190.jpg",
+     "lat": 36.0887,
+     "lon": -112.1856,
+     "taken": "2024-05-11T11:26",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1198.jpg",
+     "lat": 36.0188,
+     "lon": -112.1517,
+     "taken": "2024-05-11T16:44",
+     "caption": "Marble Canyon"
+    },
+    {
+     "src": "photos/img-1204.jpg",
+     "lat": 36.016,
+     "lon": -112.1607,
+     "taken": "2024-05-11T17:10",
+     "caption": "Marble Canyon"
+    },
+    {
+     "src": "photos/img-1209.jpg",
+     "lat": 35.9915,
+     "lon": -112.1433,
+     "taken": "2024-05-11T17:23",
+     "caption": "Marble Canyon"
+    }
+   ],
+   "kind": "park"
+  },
+  {
+   "id": "leo-carrillo",
+   "title": "Leo Carrillo",
+   "date": "2024-05-12",
+   "end": "2024-05-15",
+   "from": "Grand Canyon, AZ",
+   "to": "Leo Carrillo State Park, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -112.12,
+     36.05
+    ],
+    [
+     -112.45,
+     35.25
+    ],
+    [
+     -114.6,
+     34.85
+    ],
+    [
+     -117.3,
+     34.5
+    ],
+    [
+     -118.933,
+     34.045
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1212.jpg",
+     "lat": 34.0714,
+     "lon": -118.9822,
+     "taken": "2024-05-13T12:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1214.jpg",
+     "lat": 34.0273,
+     "lon": -118.9997,
+     "taken": "2024-05-13T12:22",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1216.jpg",
+     "lat": 34.0207,
+     "lon": -118.8895,
+     "taken": "2024-05-13T12:31",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1217.jpg",
+     "lat": 34.0683,
+     "lon": -118.9798,
+     "taken": "2024-05-13T17:01",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1218.jpg",
+     "lat": 34.021,
+     "lon": -118.9629,
+     "taken": "2024-05-13T17:04",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1221.jpg",
+     "lat": 34.0696,
+     "lon": -118.931,
+     "taken": "2024-05-13T17:38",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1223.jpg",
+     "lat": 34.0823,
+     "lon": -119.0019,
+     "taken": "2024-05-14T09:09",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1225.jpg",
+     "lat": 34.093,
+     "lon": -118.9364,
+     "taken": "2024-05-15T09:56",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "morro",
+   "title": "Morro Bay",
+   "date": "2024-05-16",
+   "end": "2024-05-18",
+   "from": "Leo Carrillo State Park, CA",
+   "to": "Morro Bay, CA",
+   "story": "",
+   "soon": true,
+   "route": [
+    [
+     -118.933,
+     34.045
+    ],
+    [
+     -120.6,
+     34.6
+    ],
+    [
+     -120.85,
+     35.37
+    ]
+   ],
+   "photos": [],
+   "kind": "camp"
+  },
+  {
+   "id": "big-sur",
+   "title": "Highway 1 and Big Sur",
+   "date": "2024-05-19",
+   "end": "2024-05-22",
+   "from": "Morro Bay, CA",
+   "to": "Big Sur, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -120.85,
+     35.37
+    ],
+    [
+     -121.0,
+     35.6
+    ],
+    [
+     -121.81,
+     36.27
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1232.jpg",
+     "lat": 36.2827,
+     "lon": -121.8764,
+     "taken": "2024-05-19T09:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1233.jpg",
+     "lat": 36.251,
+     "lon": -121.8593,
+     "taken": "2024-05-19T09:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1244.jpg",
+     "lat": 36.3166,
+     "lon": -121.792,
+     "taken": "2024-05-21T14:40",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1255.jpg",
+     "lat": 36.3074,
+     "lon": -121.7978,
+     "taken": "2024-05-21T17:24",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1258.jpg",
+     "lat": 36.325,
+     "lon": -121.816,
+     "taken": "2024-05-21T17:24",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1259.jpg",
+     "lat": 36.2514,
+     "lon": -121.7563,
+     "taken": "2024-05-22T11:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1260.jpg",
+     "lat": 36.2191,
+     "lon": -121.7772,
+     "taken": "2024-05-22T11:19",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1263.jpg",
+     "lat": 36.32,
+     "lon": -121.7328,
+     "taken": "2024-05-22T14:52",
+     "caption": "My first ponytail!"
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "san-francisco",
+   "title": "San Francisco",
+   "date": "2024-05-23",
+   "end": "2024-05-23",
+   "from": "Big Sur, CA",
+   "to": "San Francisco, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -121.81,
+     36.27
+    ],
+    [
+     -121.9,
+     36.6
+    ],
+    [
+     -122.47,
+     37.8
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1265.jpg",
+     "lat": 37.8042,
+     "lon": -122.5056,
+     "taken": "2024-05-23T18:36",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1267.jpg",
+     "lat": 37.8136,
+     "lon": -122.4076,
+     "taken": "2024-05-23T18:36",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1268.jpg",
+     "lat": 37.7536,
+     "lon": -122.4794,
+     "taken": "2024-05-23T18:37",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "sugarloaf",
+   "title": "Sugarloaf Ridge",
+   "date": "2024-05-23",
+   "end": "2024-05-24",
+   "from": "San Francisco, CA",
+   "to": "Sugarloaf Ridge State Park, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -122.47,
+     37.8
+    ],
+    [
+     -122.51,
+     38.44
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1271.jpg",
+     "lat": 38.4161,
+     "lon": -122.5247,
+     "taken": "2024-05-23T20:28",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1272.jpg",
+     "lat": 38.3997,
+     "lon": -122.5716,
+     "taken": "2024-05-23T20:28",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "humboldt",
+   "title": "Humboldt Redwoods",
+   "date": "2024-05-25",
+   "end": "2024-05-26",
+   "from": "Sugarloaf Ridge State Park, CA",
+   "to": "Humboldt Redwoods, CA",
+   "story": "",
+   "soon": false,
+   "route": [
+    [
+     -122.51,
+     38.44
+    ],
+    [
+     -123.36,
+     39.41
+    ],
+    [
+     -123.91,
+     40.31
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1276.jpg",
+     "lat": 40.334,
+     "lon": -123.8332,
+     "taken": "2024-05-25T11:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1277.jpg",
+     "lat": 40.2539,
+     "lon": -123.9191,
+     "taken": "2024-05-25T11:33",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1278.jpg",
+     "lat": 40.3653,
+     "lon": -123.8461,
+     "taken": "2024-05-25T11:34",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1279.jpg",
+     "lat": 40.2857,
+     "lon": -123.8901,
+     "taken": "2024-05-25T11:34",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1282.jpg",
+     "lat": 40.3424,
+     "lon": -123.9052,
+     "taken": "2024-05-25T11:35",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1284.jpg",
+     "lat": 40.2814,
+     "lon": -123.8826,
+     "taken": "2024-05-25T11:35",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1289.jpg",
+     "lat": 40.3612,
+     "lon": -123.9206,
+     "taken": "2024-05-25T11:35",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "redding",
+   "title": "Over the mountains to Redding",
+   "date": "2024-05-26",
+   "end": "2024-05-26",
+   "from": "Humboldt Redwoods, CA",
+   "to": "Redding, CA",
+   "story": "This was in Redding after I drove from Humboldt over the mountains on highway 36. That was the most difficult drive I have ever been on. It was beautiful and insanely technical",
+   "soon": false,
+   "route": [
+    [
+     -123.91,
+     40.31
+    ],
+    [
+     -123.4,
+     40.45
+    ],
+    [
+     -122.9,
+     40.5
+    ],
+    [
+     -122.39,
+     40.59
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1290.jpg",
+     "lat": 40.5348,
+     "lon": -122.418,
+     "taken": "2024-05-26T18:38",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1291.jpg",
+     "lat": 40.6128,
+     "lon": -122.3682,
+     "taken": "2024-05-26T18:38",
+     "caption": ""
+    }
+   ],
+   "kind": "city"
+  },
+  {
+   "id": "lake-oswego",
+   "title": "Lake Oswego: my brother's place",
+   "date": "2024-06-01",
+   "end": "2024-06-04",
+   "from": "Redding, CA",
+   "to": "Lake Oswego, OR",
+   "story": "The road trip ended at my brother's house in Lake Oswego.",
+   "soon": false,
+   "route": [
+    [
+     -122.39,
+     40.59
+    ],
+    [
+     -122.5,
+     42.3
+    ],
+    [
+     -123.1,
+     44.05
+    ],
+    [
+     -122.67,
+     45.42
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1302.jpg",
+     "lat": 45.4479,
+     "lon": -122.6553,
+     "taken": "2024-06-02T12:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1303.jpg",
+     "lat": 45.3818,
+     "lon": -122.5994,
+     "taken": "2024-06-02T12:05",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1308.jpg",
+     "lat": 45.434,
+     "lon": -122.7197,
+     "taken": "2024-06-04T22:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1309.jpg",
+     "lat": 45.3774,
+     "lon": -122.6637,
+     "taken": "2024-06-04T22:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1310.jpg",
+     "lat": 45.439,
+     "lon": -122.6417,
+     "taken": "2024-06-04T22:47",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1311.jpg",
+     "lat": 45.3646,
+     "lon": -122.6821,
+     "taken": "2024-06-04T22:47",
+     "caption": ""
+    }
+   ],
+   "kind": "home"
+  },
+  {
+   "id": "cottonwood",
+   "title": "Fourth of July at Cottonwood Canyon",
+   "date": "2024-07-03",
+   "end": "2024-07-04",
+   "from": "Lake Oswego, OR",
+   "to": "Cottonwood Canyon State Park, OR",
+   "story": "Fourth of July with my brother and my nephew at Cottonwood Canyon. After staying at his place, I finally got him out to camp with me.",
+   "soon": false,
+   "route": [
+    [
+     -122.67,
+     45.42
+    ],
+    [
+     -121.2,
+     45.62
+    ],
+    [
+     -120.47,
+     45.48
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-1803.jpg",
+     "lat": 45.4312,
+     "lon": -120.4296,
+     "taken": "2024-07-03T21:20",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1809.jpg",
+     "lat": 45.5219,
+     "lon": -120.4816,
+     "taken": "2024-07-04T09:29",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1814.jpg",
+     "lat": 45.4304,
+     "lon": -120.4984,
+     "taken": "2024-07-04T09:39",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1826.jpg",
+     "lat": 45.43,
+     "lon": -120.3933,
+     "taken": "2024-07-04T09:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1880.jpg",
+     "lat": 45.4482,
+     "lon": -120.5312,
+     "taken": "2024-07-04T09:56",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1885.jpg",
+     "lat": 45.5127,
+     "lon": -120.536,
+     "taken": "2024-07-04T12:37",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1888.jpg",
+     "lat": 45.4559,
+     "lon": -120.5024,
+     "taken": "2024-07-04T12:37",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1892.jpg",
+     "lat": 45.4419,
+     "lon": -120.4773,
+     "taken": "2024-07-04T12:37",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1898.jpg",
+     "lat": 45.5013,
+     "lon": -120.5475,
+     "taken": "2024-07-04T12:42",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1901.jpg",
+     "lat": 45.5201,
+     "lon": -120.4124,
+     "taken": "2024-07-04T12:42",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1909.jpg",
+     "lat": 45.4509,
+     "lon": -120.4719,
+     "taken": "2024-07-04T13:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1914.jpg",
+     "lat": 45.5089,
+     "lon": -120.4438,
+     "taken": "2024-07-04T16:48",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1927.jpg",
+     "lat": 45.4724,
+     "lon": -120.4937,
+     "taken": "2024-07-04T16:50",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-1936.jpg",
+     "lat": 45.4794,
+     "lon": -120.5485,
+     "taken": "2024-07-04T16:55",
+     "caption": ""
+    }
+   ],
+   "kind": "camp"
+  },
+  {
+   "id": "sellwood",
+   "title": "Home: Sellwood, Portland",
+   "date": "2024-07-15",
+   "end": "2024-07-27",
+   "from": "Cottonwood Canyon State Park, OR",
+   "to": "Sellwood, Portland, OR",
+   "story": "After the trip I moved to Portland, and I chose Sellwood as my first place to live. The first thing we did was go kayaking, which is why I picked Sellwood.",
+   "soon": false,
+   "route": [
+    [
+     -120.47,
+     45.48
+    ],
+    [
+     -121.2,
+     45.62
+    ],
+    [
+     -122.65,
+     45.465
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/img-2127.jpg",
+     "lat": 45.407,
+     "lon": -122.7209,
+     "taken": "2024-07-15T15:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-2128.jpg",
+     "lat": 45.4349,
+     "lon": -122.5979,
+     "taken": "2024-07-15T15:49",
+     "caption": ""
+    },
+    {
+     "src": "photos/img-2259.jpg",
+     "lat": 45.5078,
+     "lon": -122.6082,
+     "taken": "2024-07-27T20:26",
+     "caption": ""
+    }
+   ],
+   "kind": "home"
+  }
+ ],
+ "kinds": {
+  "camp": "Camping",
+  "park": "National park",
+  "city": "City or town",
+  "home": "Home and family"
+ },
+ "parts": [
+  {
+   "id": "part-ready",
+   "title": "Getting ready",
+   "first": "beta",
+   "last": "build"
+  },
+  {
+   "id": "part-south",
+   "title": "Leaving the South",
+   "first": "dry-run",
+   "last": "mineral-wells"
+  },
+  {
+   "id": "part-southwest",
+   "title": "The Southwest",
+   "first": "amarillo",
+   "last": "zion"
+  },
+  {
+   "id": "part-west",
+   "title": "The West Coast",
+   "first": "vegas",
+   "last": "sellwood"
+  }
+ ],
+ "badges": false,
+ "guide": "As with everything... it begins with an ending."
+}
